@@ -1,0 +1,11 @@
+{
+  "name": "calendar-todo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check/check.mjs"
+  },
+  "dependencies": {
+    "joi": "^18.3.2"
+  }
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>todo</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Pretendard Variable", Pretendard, system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body class="min-h-dvh bg-stone-100 font-sans text-stone-900 antialiased">
+    <main
+      class="mx-auto flex min-h-dvh w-full max-w-sm flex-col justify-center px-4 py-10"
+    >
+      <div class="mb-6 text-center">
+        <span
+          class="mx-auto mb-3 grid size-12 place-items-center rounded-2xl bg-stone-900 text-lg font-bold text-white"
+          >18</span
+        >
+        <h1 class="text-2xl font-bold tracking-tight">Todo</h1>
+      </div>
+
+      <section class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
+        <form class="space-y-4" novalidate>
+          <label class="block">
+            <span class="mb-1.5 block text-sm font-semibold">イーメール</span>
+            <input
+              type="email"
+              placeholder="メールアドレスを入力"
+              autocomplete="email"
+              class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-[15px] outline-none focus:border-stone-900 focus:ring-4 focus:ring-stone-100"
+            />
+          </label>
+          <label class="block">
+            <span class="mb-1.5 block text-sm font-semibold">パスワード</span>
+            <input
+              type="password"
+              placeholder="パスワード入力"
+              autocomplete="current-password"
+              class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-[15px] outline-none focus:border-stone-900 focus:ring-4 focus:ring-stone-100"
+            />
+          </label>
+
+          <p
+            class="hidden rounded-xl bg-rose-50 px-3.5 py-2.5 text-sm text-rose-700 ring-1 ring-rose-200"
+          ></p>
+
+          <button
+            type="submit"
+            class="w-full rounded-xl bg-stone-900 py-3 text-[15px] font-semibold text-white hover:bg-stone-700 disabled:opacity-40"
+          >
+            ログイン
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./login.js"></script>
+  </body>
+</html>

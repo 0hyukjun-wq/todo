@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model attendances {
+  id     Int    @id @default(autoincrement()) @db.UnsignedInt
+  name   String @db.VarChar(100)
+  phone  String @db.VarChar(20)
+  teamId Int    @db.UnsignedInt
+  teams  teams  @relation(fields: [teamId], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "attendances_ibfk_1")
+
+  @@index([teamId], map: "teamId")
+}
+
+model teams {
+  id          Int           @id @default(autoincrement()) @db.UnsignedInt
+  name        String        @db.VarChar(100)
+  attendances attendances[]
+}
